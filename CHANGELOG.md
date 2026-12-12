@@ -19,6 +19,7 @@
 
 ### Features
 
+- feat: |Web Push| Enable new mail notifications even when the mailbox page is closed.
 - feat: |Admin| Set the random letter count and a custom prefix when creating one or multiple mailboxes.
 - feat: |Webhook| Improve the Bark preset to POST to `/push` with `device_key` in the JSON body instead of the URL; mail content is no longer included by default, and saved Webhook configurations are unchanged.
 - feat: |i18n| Add Traditional Chinese, French, Russian, and Italian across the interface, Worker, Telegram, and documentation.
